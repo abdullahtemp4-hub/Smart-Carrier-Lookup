@@ -1,25 +1,20 @@
-# Carrier Lookup Smart
+# Smart Carrier Lookup: Motor Carrier Lookup and Bulk Screening
 
-<table width="100%" cellpadding="18" cellspacing="0" border="0">
-<tr>
-<td width="32%" align="center">
-<img src="https://res.cloudinary.com/dmh3yyu3p/image/upload/v1790148138/logo_vulhph.png" alt="Smart Carrier Lookup logo" width="150" />
-</td>
-<td valign="middle">
-<h1>Muhammad Abdullah</h1>
-<p><a href="mailto:abdullahtemp4@gmail.com">Email</a></p>
-<p><a href="https://smart-carrier-lookup.netlify.app">Website</a></p>
-</td>
-</tr>
-</table>
+![Smart Carrier Lookup logo](https://res.cloudinary.com/dmh3yyu3p/image/upload/v1790148138/logo_vulhph.png)
 
-## Product Proposal
+**Smart Carrier Lookup** is a private Windows desktop application for freight brokers, dispatchers, and carrier onboarding and compliance teams. Research a motor carrier or screen DOT and MC/MX lists in bulk: search by USDOT number, docket, company, officer, phone, or email; review public-source carrier information; apply qualification rules; and export CSV, HTML, and PDF reports.
+
+Carrier information is retrieved live from documented public data services, including US DOT Socrata datasets and the optional FMCSA QCMobile integration. This is an independent research tool, not an official government service, and it does not include an offline carrier database.
+
+**[Visit the product website](https://smart-carrier-lookup.netlify.app)** · **[Contact for access and licensing](mailto:abdullahtemp4@gmail.com)**
+
+## Product Overview
 
 **Prepared for freight, brokerage, dispatch, compliance, onboarding, insurance, and factoring workflows**
 
-Carrier Lookup Smart is a private Windows application for researching motor carriers and processing carrier lists at scale. It combines live public-source lookups, configurable qualification rules, and practical report exports in one local browser-based workflow.
+Smart Carrier Lookup is a private Windows application for researching motor carriers and processing carrier lists at scale. It combines live public-source lookups, configurable qualification rules, and practical report exports in one local browser-based workflow.
 
-This proposal describes the product and its authorized distribution model. The executable is not published in this repository.
+This repository contains product documentation and demo media. The executable is distributed separately to authorized users and is not published here.
 
 ## 1. The Problem
 
@@ -35,10 +30,10 @@ Teams may need to:
 
 ## 2. Proposed Solution
 
-Carrier Lookup Smart provides two connected workflows:
+Smart Carrier Lookup provides two connected workflows:
 
 1. **Single-carrier research** for quickly opening a detailed carrier record.
-2. **Bulk extraction** for processing ranges or lists, filtering records, and exporting the accepted results. It generates 1000s of Leads in seconds.
+2. **Bulk extraction** for processing ranges or lists, filtering records, and exporting the accepted results.
 
 The application runs on the user's Windows computer, starts a local web server, and opens the interface in Microsoft Edge or Google Chrome. Source requests are made to the documented public services; the application does not ship an offline copy of carrier data.
 
@@ -130,9 +125,9 @@ The product documentation identifies these services:
 - FMCSA QCMobile when the optional FMCSA integration is enabled.
 - NHTSA vPIC for VIN decoding.
 
-Carrier Lookup Smart presents third-party public data. It does not create, verify, or guarantee that data. Source availability, schema changes, freshness, completeness, and rate limits remain outside the application's control.
+Smart Carrier Lookup presents third-party public data. It does not create, verify, or guarantee that data. Source availability, schema changes, freshness, completeness, and rate limits remain outside the application's control.
 
-The product is a research and screening aid, not a compliance system. It can generate 1000s of Leads in seconds.
+The product is a research and screening aid, not a compliance system.
 
 ## 8. Demo
 
@@ -212,7 +207,7 @@ The executable and protected ZIP are deliberately not published in this document
 
 ## 11. License And Ownership
 
-Carrier Lookup Smart is proprietary software owned and published by Muhammad Abdullah, trading as HAULIXX LOGISTICS. The software is licensed, not sold. Authorized use is governed by the `License.txt` file supplied with the package.
+Smart Carrier Lookup is proprietary software owned and published by Muhammad Abdullah, trading as HAULIXX LOGISTICS. The software is licensed, not sold. Authorized use is governed by the `License.txt` file supplied with the package.
 
 The product license generally permits authorized internal business use and one archival backup, subject to the named-user and installation limits stated by the owner. It does not permit copying, modification, reverse engineering, resale, sublicensing, public uploading, or unauthorized sharing.
 
