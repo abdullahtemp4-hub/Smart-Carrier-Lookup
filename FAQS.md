@@ -3,9 +3,9 @@
 ## General
 
 <details>
-<summary>What is Carrier Lookup Auto?</summary>
+<summary>What is Smart Carrier Lookup?</summary>
 
-Carrier Lookup Auto is a private Windows application for researching individual motor carriers, processing carrier lists in bulk, applying qualification rules, and exporting CSV, HTML, and PDF reports. It can create 1000s of Leads in seconds.
+Smart Carrier Lookup is a private Windows application for researching individual motor carriers, processing carrier lists in bulk, applying qualification rules, and exporting CSV, HTML, and PDF reports.
 
 </details>
 
@@ -26,7 +26,7 @@ You can search by DOT number, MC/MX/FF docket number, email, phone, officer name
 <details>
 <summary>Does it get data from its own datasets?</summary>
 
-No. Carrier Lookup Auto does not contain its own offline carrier dataset. It retrieves carrier information live from the documented public data services, primarily US DOT Socrata datasets and, when enabled, the FMCSA QCMobile API. NHTSA vPIC is used separately for VIN decoding.
+No. Smart Carrier Lookup does not contain its own offline carrier dataset. It retrieves carrier information live from the documented public data services, primarily US DOT Socrata datasets and, when enabled, the FMCSA QCMobile API. NHTSA vPIC is used separately for VIN decoding.
 
 The application may temporarily cache source responses locally when caching is enabled, but these cached responses are not the application's own carrier dataset or an independent source of record.
 
@@ -65,7 +65,7 @@ Use a modern browser such as Microsoft Edge or Google Chrome. The application st
 <details>
 <summary>Do I need an internet connection?</summary>
 
-Yes. Carrier data is fetched live from the documented public data services. Carrier Lookup Auto does not include an offline copy of the carrier data.
+Yes. Carrier data is fetched live from the documented public data services. Smart Carrier Lookup does not include an offline copy of the carrier data.
 
 </details>
 
@@ -104,7 +104,7 @@ Runtime files such as `.env`, `data/`, and `logs/` are created automatically whe
 <details>
 <summary>Is the software portable?</summary>
 
-Yes. Carrier Lookup Auto is distributed as a portable executable. No installer or registry installation is required. To uninstall it, close the application and delete its folder.
+Yes. Smart Carrier Lookup is distributed as a portable executable. No installer or registry installation is required. To uninstall it, close the application and delete its folder.
 
 </details>
 
@@ -199,7 +199,7 @@ It is given in the repository. Here: [open the tutorial video](https://res.cloud
 <details>
 <summary>Where does the carrier data come from?</summary>
 
-Carrier Lookup Auto reads data from the documented public services, including US DOT Socrata datasets and, when enabled, the FMCSA QCMobile API. NHTSA vPIC is used separately for VIN decoding.
+Smart Carrier Lookup reads data from the documented public services, including US DOT Socrata datasets and, when enabled, the FMCSA QCMobile API. NHTSA vPIC is used separately for VIN decoding.
 
 The application also provides outbound links to services such as Safer, Fleetfax, BrokerSnapshot, and Motus, but it does not scrape or read those websites.
 
@@ -280,7 +280,7 @@ No. Administrator rights are not required for normal operation.
 <details>
 <summary>What should I do if Windows shows a SmartScreen or firewall prompt?</summary>
 
-Windows may display a SmartScreen or firewall prompt when the executable is first run. Carrier Lookup Auto works locally on your computer and its server runs on `127.0.0.1`, so the application itself does not expose its local web interface to the network.
+Windows may display a SmartScreen or firewall prompt when the executable is first run. Smart Carrier Lookup works locally on your computer and its server runs on `127.0.0.1`, so the application itself does not expose its local web interface to the network.
 
 </details>
 
@@ -339,24 +339,24 @@ The licence may be terminated by the owner. Upon termination, the licensee must 
 ## Data Use & Disclaimer
 
 <details>
-<summary>Does Carrier Lookup Auto guarantee that carrier information is accurate?</summary>
+<summary>Does Smart Carrier Lookup guarantee that carrier information is accurate?</summary>
 
-Carrier Lookup Auto presents information obtained from third-party public data services and publicly available government datasets. The information may be incomplete, outdated, unavailable, or missing from the underlying source.
+Smart Carrier Lookup presents information obtained from third-party public data services and publicly available government datasets. The information may be incomplete, outdated, unavailable, or missing from the underlying source.
 
 </details>
 
 
 <details>
-<summary>Can Carrier Lookup Auto replace official FMCSA records?</summary>
+<summary>Can Smart Carrier Lookup replace official FMCSA records?</summary>
 
 No. It is a research tool and does not replace official FMCSA records or the user's own regulatory, safety, compliance, or underwriting procedures.
 
 </details>
 
 <details>
-<summary>Is Carrier Lookup Auto affiliated with FMCSA, US DOT, or NHTSA?</summary>
+<summary>Is Smart Carrier Lookup affiliated with FMCSA, US DOT, or NHTSA?</summary>
 
-No. Carrier Lookup Auto is an independent product and is not affiliated with, endorsed by, sponsored by, or connected to FMCSA, the US Department of Transportation, or NHTSA. It is also independent of Motus, Safer, Fleetfax, and BrokerSnapshot.
+No. Smart Carrier Lookup is an independent product and is not affiliated with, endorsed by, sponsored by, or connected to FMCSA, the US Department of Transportation, or NHTSA. It is also independent of Motus, Safer, Fleetfax, and BrokerSnapshot.
 
 </details>
 
